@@ -2,7 +2,9 @@
 Esto son los ejercicios de un examen de otro instituto en el año 2004.
 
 ## Ejercicio 1 (2,5 puntos):
-Hay que crear un método denominado _busqueda_array_unidimensional()_. Se le pasarán 2 parámetros:  
+Generar en el main una lista de 20 numeros aleatorios entre [1..10].
+
+Después, hay que crear un método denominado _busqueda_array_unidimensional()_. Se le pasarán 2 parámetros:  
 - Un valor entero que se leerá por teclado previamente en el main.
 - Un array unidimensional de números enteros (también leído previamente en el main).
 
